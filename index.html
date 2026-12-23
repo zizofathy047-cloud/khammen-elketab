@@ -627,9 +627,20 @@ window.AUDIO_FILES={"m01":1,"m02":1,"m03":1,"m04":1,"m05":1,"m06":1,"m07":1,"m08
     $('r-title').textContent = stars === 3 ? 'ممتاز! المرحلة كاملة' : (G.lv <= 0 ? 'خلصت المحاولات' : 'خلصت المرحلة');
     $('r-sub').innerHTML = 'إجابات صح: ' + G.ok + ' من ' + STAGE + ' · نقاط المرحلة: ' + G.pts + (bonus ? ' + ' + bonus : '') +
       '<br>إجمالي نقاطك: ' + S.points;
-    var nb = $('btn-next-stage');
+    var nb = $('btn-next-stage'), rb = $('btn-replay');
+    var failed = G.lv <= 0;
     if (st + 1 < total) { nb.hidden = false; nb.textContent = 'المرحلة اللي بعدها'; }
     else { nb.hidden = true; }
+    // لو خلصت المحاولات: الأهم إنه يعيد المرحلة، مش يكمّل
+    if (failed) {
+      rb.className = 'btn primary';
+      nb.className = 'btn';
+      rb.textContent = 'أعد المرحلة';
+    } else {
+      rb.className = 'btn';
+      nb.className = 'btn primary';
+      rb.textContent = 'أعد المرحلة';
+    }
     show('s-result');
     renderHome();
   }
