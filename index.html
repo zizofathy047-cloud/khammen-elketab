@@ -52,13 +52,13 @@ a{color:var(--acc)}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
 .modes{display:grid;gap:10px;margin:0 0 14px}
 .mode{display:flex;align-items:center;gap:12px;padding:12px;text-align:right;width:100%}
-.mode .ic{width:42px;height:42px;flex:0 0 42px;border-radius:10px;display:grid;place-items:center;font-size:1.15rem;color:#fff;background:var(--acc)}
+.mode .ic{width:42px;height:42px;flex:0 0 42px;border-radius:10px;display:grid;place-items:center;font-size:1.25rem;background:var(--panel2);border:1px solid var(--line)}
 .mode .tx{flex:1;min-width:0}
 .mode .tx b{display:block;font-size:1.02rem}
 .mode .tx span{font-size:.78rem;color:var(--muted)}
 .mode .go{color:var(--muted);font-size:1.2rem}
 .mode.mixed{border-color:var(--gold)}
-.mode.mixed .ic{background:var(--gold)}
+.mode.mixed .ic{background:color-mix(in srgb,var(--gold) 18%,var(--panel2));border-color:var(--gold)}
 
 /* ---------- شريط الاستكمال ---------- */
 .resume{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:0 0 14px;border-color:var(--acc)}
@@ -152,12 +152,11 @@ a{color:var(--acc)}
   <!-- الرئيسية -->
   <section id="s-home" class="screen">
     <div class="hero">
-      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
-        <rect x="6" y="8" width="44" height="48" rx="5" fill="#8c2f39"/>
-        <rect x="14" y="8" width="38" height="48" rx="5" fill="#a8404a"/>
-        <path d="M22 20h22M22 27h22M22 34h14" stroke="#f4e9d2" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="46" cy="46" r="11" fill="#a9812f"/>
-        <text x="46" y="51" font-size="15" font-weight="700" text-anchor="middle" fill="#fff" font-family="Tahoma,sans-serif">؟</text>
+      <svg class="mark" viewBox="0 0 56 56" aria-hidden="true">
+        <rect x="8" y="4" width="40" height="48" rx="5" fill="#8c2f39"/>
+        <rect x="8" y="4" width="7" height="48" fill="#000" opacity=".22"/>
+        <text x="32" y="38" font-size="27" font-weight="700" text-anchor="middle" fill="#f4e9d2" font-family="Tahoma,Arial,sans-serif">؟</text>
+        <rect x="39" y="4" width="5" height="15" fill="#a9812f"/>
       </svg>
       <div>
         <h1>خمّن الكتاب</h1>
